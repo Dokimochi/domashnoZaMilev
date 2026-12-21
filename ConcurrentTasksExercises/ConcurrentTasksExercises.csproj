@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>Exercise12.Program</StartupObject>
+    <StartupObject>Exercise13.Program</StartupObject>
     <!-- "dotnet run" uses the output folder as working directory, like Visual Studio,
          so files such as monday.txt and log.txt are created in bin/Debug/net10.0/ -->
     <RunWorkingDirectory>$(MSBuildProjectDirectory)/bin/$(Configuration)/$(TargetFramework)</RunWorkingDirectory>
