@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>Exercise02.Program</StartupObject>
+    <StartupObject>Exercise03.Program</StartupObject>
   </PropertyGroup>
 
 </Project>
